@@ -1,0 +1,10 @@
+所有目录:https://oj.ahstu.cc/JudgeOnline/contest.php?tag_id=10
+# 2018: https://oj.ahstu.cc/JudgeOnline/contest.php?cid=1323
+# 2017: https://oj.ahstu.cc/JudgeOnline/contest.php?cid=1167
+# 2016: https://oj.ahstu.cc/JudgeOnline/contest.php?cid=1079
+# 2015: https://oj.ahstu.cc/JudgeOnline/contest.php?cid=1078
+# 2014: https://oj.ahstu.cc/JudgeOnline/contest.php?cid=1077
+# 2013: https://oj.ahstu.cc/JudgeOnline/contest.php?cid=1076
+# 2012: https://oj.ahstu.cc/JudgeOnline/contest.php?cid=1075
+# 2011: https://oj.ahstu.cc/JudgeOnline/contest.php?cid=1074
+# 2010: https://oj.ahstu.cc/JudgeOnline/contest.php?cid=1073
